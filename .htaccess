@@ -1,0 +1,6 @@
+# Hébergement mutualisé : si le domaine pointe sur ce dossier (et non sur /public),
+# cette règle envoie toutes les visites vers /public.
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>
